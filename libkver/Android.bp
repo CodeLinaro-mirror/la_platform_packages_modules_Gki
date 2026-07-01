@@ -15,6 +15,7 @@
 // A library to parse kernel versions, including kernel releases and KMI versions.
 package {
     default_applicable_licenses: ["Android-Apache-2.0"],
+    default_team: "trendy_team_android_kernel",
 }
 
 cc_defaults {
